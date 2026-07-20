@@ -1,0 +1,6 @@
+{"email": "json_user1@example.com", "cookies": "NetflixSession=premium_4k_usa", "account_type": "Premium", "country": "US", "plan": "Premium Plan", "screens": 4, "quality": "4K Ultra HD"}
+txt_user1@example.com:NetflixSession=standard_hd_uk_data
+txt_user2@example.com|NetflixSession=basic_sd_india_data
+{"email": "json_user2@example.com", "cookies": "NetflixSession=premium_uhd_japan", "account_type": "Premium", "country": "Japan", "plan": "Premium Plan", "screens": 4, "quality": "4K Ultra HD"}
+txt_user3@example.com,NetflixSession=standard_hd_canada_data
+NetflixSession=premium_4k_australia_cookies_only

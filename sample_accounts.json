@@ -1,0 +1,82 @@
+[
+  {
+    "email": "premium_user_us@example.com",
+    "cookies": "NetflixSession=premium_4k_ultra_hd_usa_netflix_cookies_data_here",
+    "account_type": "Premium",
+    "country": "US",
+    "plan": "Premium Plan",
+    "screens": 4,
+    "quality": "4K Ultra HD",
+    "status": "Active"
+  },
+  {
+    "email": "standard_user_uk@example.com",
+    "cookies": "NetflixSession=standard_hd_uk_netflix_cookies_data_here",
+    "account_type": "Standard",
+    "country": "UK",
+    "plan": "Standard Plan",
+    "screens": 2,
+    "quality": "1080p HD",
+    "status": "Active"
+  },
+  {
+    "email": "basic_user_in@example.com",
+    "cookies": "NetflixSession=basic_sd_india_netflix_cookies_data_here",
+    "account_type": "Basic",
+    "country": "India",
+    "plan": "Basic Plan",
+    "screens": 1,
+    "quality": "480p SD",
+    "status": "Active"
+  },
+  {
+    "email": "premium_user_jp@example.com",
+    "cookies": "NetflixSession=premium_uhd_japan_netflix_cookies",
+    "account_type": "Premium",
+    "country": "Japan",
+    "plan": "Premium Plan",
+    "screens": 4,
+    "quality": "4K Ultra HD",
+    "status": "Active"
+  },
+  {
+    "email": "standard_user_ca@example.com",
+    "cookies": "NetflixSession=standard_hd_canada_netflix_cookies",
+    "account_type": "Standard",
+    "country": "Canada",
+    "plan": "Standard Plan",
+    "screens": 2,
+    "quality": "1080p HD",
+    "status": "Active"
+  },
+  {
+    "email": "premium_user_au@example.com",
+    "cookies": "NetflixSession=premium_4k_australia_netflix_cookies",
+    "account_type": "Premium",
+    "country": "Australia",
+    "plan": "Premium Plan",
+    "screens": 4,
+    "quality": "4K Ultra HD",
+    "status": "Active"
+  },
+  {
+    "email": "basic_user_br@example.com",
+    "cookies": "NetflixSession=basic_sd_brazil_netflix_cookies",
+    "account_type": "Basic",
+    "country": "Brazil",
+    "plan": "Basic Plan",
+    "screens": 1,
+    "quality": "480p SD",
+    "status": "Active"
+  },
+  {
+    "email": "standard_user_de@example.com",
+    "cookies": "NetflixSession=standard_hd_germany_netflix_cookies",
+    "account_type": "Standard",
+    "country": "Germany",
+    "plan": "Standard Plan",
+    "screens": 2,
+    "quality": "1080p HD",
+    "status": "Active"
+  }
+]

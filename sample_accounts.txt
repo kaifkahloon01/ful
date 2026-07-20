@@ -1,0 +1,8 @@
+user1@example.com:NetflixSession=premium_4k_ultra_hd_usa_cookies_data
+user2@example.com|NetflixSession=standard_hd_uk_cookies_data
+user3@example.com,NetflixSession=basic_sd_india_cookies_data
+user4@example.com:NetflixSession=premium_uhd_japan_cookies_data
+user5@example.com|NetflixSession=standard_hd_canada_cookies_data
+user6@example.com,NetflixSession=premium_4k_australia_cookies_data
+user7@example.com:NetflixSession=basic_sd_brazil_cookies_data
+user8@example.com|NetflixSession=standard_hd_germany_cookies_data
